@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36090516/README.md)
+[README.md](https://github.com/user-attachments/files/35648271/README.md)
 # MyCiclo — Bitácora digital y canal educativo para el monitoreo ovulatorio
 
 **Asignatura:** DSY1105 · Desarrollo de Aplicaciones Móviles · Duoc UC, sede Viña del Mar
@@ -37,6 +37,22 @@ myCiclo SpA es un emprendimiento FemTech chileno que desarrolla **EVA**, un disp
 | Recordatorio diario | Notificación local configurable (hora y minutos) para realizar la observación. |
 | Privacidad | Los datos del diario viven solo en el teléfono (Room) y la app bloquea capturas de pantalla. |
 
+### Screenshot
+
+1.login 
+<img width="390" height="855" alt="image" src="https://github.com/user-attachments/assets/8707ab11-c51e-48c7-a46b-7c1bb9aa88e2" />
+2.crear cuenta
+<img width="318" height="882" alt="image" src="https://github.com/user-attachments/assets/05baf455-1e36-44fd-86d5-c5c196e9bc51" />
+3. pantalla inciial
+<img width="397" height="849" alt="image" src="https://github.com/user-attachments/assets/37c382d2-0f40-4c16-bf0c-c1fcf1e85b58" />
+4.camara
+<img width="383" height="845" alt="image" src="https://github.com/user-attachments/assets/9c427644-e33e-44a3-a6c1-7b67fb4987bc" />
+5.modulo informacion
+<img width="243" height="523" alt="image" src="https://github.com/user-attachments/assets/0f01fa82-4f6e-4f4c-bcdd-d2c99bf6e301" />
+6.reccordatiorio diario
+<img width="246" height="522" alt="image" src="https://github.com/user-attachments/assets/aeb0061c-9f15-42b1-bea7-216d6ff311b5" />
+7.calendario
+<img width="232" height="531" alt="image" src="https://github.com/user-attachments/assets/5835e995-fc72-4aa9-8e95-85a84eb5049e" />
 
 
 ### Arquitectura
@@ -106,5 +122,4 @@ Para instalarlo: copiarlo al teléfono (o arrastrarlo al emulador) y abrirlo. An
 
 ## 7. Pruebas unitarias
 Ubicadas en `app/src/test`: validaciones, utilidades de fechas, lógica de la ventana fértil (`DiarioViewModel`), `LoginViewModel`, `RegistroViewModel`, `EducacionRepository` y cálculo del recordatorio.
-
 
